@@ -1,5 +1,5 @@
-### Wood Gear
-![Wooden Gear Recipe](https://media.forgecdn.net/attachments/303/637/wood-gear-recipe.png)
+## Wood, Flint and the Stone Gear Recipe's can be found here.
+### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
 
 
 ## Gear's maker Block
