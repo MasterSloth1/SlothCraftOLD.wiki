@@ -1,4 +1,5 @@
 # Welcome to the SlothCraft wiki!
+### WIP
 
 ## stuff and things
 ### Planned features
