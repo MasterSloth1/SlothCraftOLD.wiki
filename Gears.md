@@ -1,5 +1,7 @@
 ## Wood, Flint and the Stone Gear Recipe's can be found here.
-![Wooden Gear Recipe](https://drive.google.com/file/d/1tUS-SZr0JjtqNk8VJ5oihptlzhMfUoDU/view?usp=sharing)### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
+![Wooden Gear Recipe](https://drive.google.com/file/d/1tUS-SZr0JjtqNk8VJ5oihptlzhMfUoDU/view?usp=sharing)
+
+### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
 
 
 
