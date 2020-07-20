@@ -1,6 +1,5 @@
-# Welcome to the SlothCraft wiki! ### WIP
-
-## stuff and things
+# Welcome to the SlothCraft wiki! 
+### **_This Wiki is still a WIP_**
 ### Planned features
 1. Armour - Helmet, Chestplate, Leggings and Boots.
 2. Tools - Axe, Hammer, Pickaxe
