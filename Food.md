@@ -1,6 +1,7 @@
 nom nom nom
 
 * Bacon
+![](/images/bacon.jpg)
 * Orange
 * Banana
 * Cheese
